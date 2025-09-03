@@ -1,0 +1,7 @@
+D:\ГосНИИАС\Обучение с подкреплением\Agent_TicTacToe_withClasses\Agent_TicTacToe_withClasses\obj\Debug\Agent_TicTacToe_withClasses.csproj.AssemblyReference.cache
+D:\ГосНИИАС\Обучение с подкреплением\Agent_TicTacToe_withClasses\Agent_TicTacToe_withClasses\obj\Debug\Agent_TicTacToe_withClasses.csproj.CoreCompileInputs.cache
+D:\ГосНИИАС\Обучение с подкреплением\Agent_TicTacToe_withClasses\Agent_TicTacToe_withClasses\bin\Debug\Agent_TicTacToe_withClasses.exe.config
+D:\ГосНИИАС\Обучение с подкреплением\Agent_TicTacToe_withClasses\Agent_TicTacToe_withClasses\bin\Debug\Agent_TicTacToe_withClasses.exe
+D:\ГосНИИАС\Обучение с подкреплением\Agent_TicTacToe_withClasses\Agent_TicTacToe_withClasses\bin\Debug\Agent_TicTacToe_withClasses.pdb
+D:\ГосНИИАС\Обучение с подкреплением\Agent_TicTacToe_withClasses\Agent_TicTacToe_withClasses\obj\Debug\Agent_TicTacToe_withClasses.exe
+D:\ГосНИИАС\Обучение с подкреплением\Agent_TicTacToe_withClasses\Agent_TicTacToe_withClasses\obj\Debug\Agent_TicTacToe_withClasses.pdb
